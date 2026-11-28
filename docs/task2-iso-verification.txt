@@ -1,0 +1,8 @@
+== ISO file ==
+total 1.5G
+-rw-rw-r-- 1 sonu sonu 1.5G Nov 13 13:00 Rocky-10-latest-x86_64-minimal.iso
+-rw-rw-r-- 1 sonu sonu  166 Nov 13 19:58 Rocky-10-latest-x86_64-minimal.iso.CHECKSUM
+== Checksum verification ==
+Rocky-10-latest-x86_64-minimal.iso: OK
+== Verified on ==
+Sat Nov 28 04:33:53 PM IST 2026
