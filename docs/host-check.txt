@@ -1,0 +1,20 @@
+== Date ==
+Sat Nov 28 03:03:42 PM IST 2026
+== OS ==
+Description:	Ubuntu 26.04.1 LTS
+== CPU virtualization (vmx/svm count, 1+ चाहिए) ==
+24
+== x86-64-v3 flags (चारों आने चाहिए: avx2 bmi2 fma movbe) ==
+avx2
+bmi2
+fma
+movbe
+== CPU cores ==
+12
+== RAM ==
+               total        used        free      shared  buff/cache   available
+Mem:            14Gi       6.6Gi       3.0Gi       1.4Gi       7.2Gi       8.3Gi
+Swap:          4.0Gi       1.8Gi       2.2Gi
+== Disk ==
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p6  185G  126G   50G  72% /
