@@ -1,0 +1,27 @@
+== virsh net-list ==
+ Name        State    Autostart   Persistent
+----------------------------------------------
+ default     active   yes         yes
+ rhcsa-net   active   yes         yes
+
+== bridge interface ==
+virbr50          DOWN           192.168.50.1/24 
+== network XML (live) ==
+<network>
+  <name>rhcsa-net</name>
+  <uuid>4bc84616-e68a-44c6-b7bd-6f825eaf200f</uuid>
+  <forward mode='nat'>
+    <nat>
+      <port start='1024' end='65535'/>
+    </nat>
+  </forward>
+  <bridge name='virbr50' stp='on' delay='0'/>
+  <mac address='52:54:00:39:9f:36'/>
+  <domain name='rhcsa.lab'/>
+  <ip address='192.168.50.1' netmask='255.255.255.0'>
+    <dhcp>
+      <range start='192.168.50.100' end='192.168.50.200'/>
+    </dhcp>
+  </ip>
+</network>
+
