@@ -1,0 +1,18 @@
+== kvm-ok ==
+INFO: /dev/kvm exists
+KVM acceleration can be used
+== groups ==
+sonu adm cdrom sudo dip plugdev users lpadmin lxd docker libvirt ollama kvm
+== virsh (bina sudo) ==
+ Id   Name   State
+--------------------
+
+== libvirt version ==
+Compiled against library: libvirt 12.0.0
+Using library: libvirt 12.0.0
+Using API: QEMU 12.0.0
+== default network ==
+ Name      State    Autostart   Persistent
+--------------------------------------------
+ default   active   yes         yes
+
